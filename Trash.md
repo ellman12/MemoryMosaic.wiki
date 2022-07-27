@@ -1,0 +1,1 @@
+This page shows every item you have deleted, and allows controlling of how items are sorted. From here, items can be permanently deleted from the library and server.
