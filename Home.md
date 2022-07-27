@@ -1,1 +1,3 @@
 Welcome to the Photos Storage Server (PSS) Wiki!
+
+Photos Storage Server (PSS) is the ultimate way to store, sort, and organize a lifetime of photos and videos. It is a free and open source, locally-hosted Blazor Server App designed as a replacement for Google Photos. It is designed to be used by a single person, and ran on a local Windows server (Linux hasn't been tested). PSS is powered by a PostgreSQL database. This database manages your library of items, what albums you have, what is in your Trash, everything. The files themselves are stored on the local file system, while the database stores relative paths (also known as short paths or shortPaths) to where they are.
