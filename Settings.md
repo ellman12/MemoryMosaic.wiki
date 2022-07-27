@@ -1,0 +1,1 @@
+Settings actually has a lot going on. It has Settings, Stats, Maintenance, and Debug. Each one should be self-explanatory.
