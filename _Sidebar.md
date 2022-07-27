@@ -1,4 +1,4 @@
-# [Home](https://github.com/ellman12/Photos-Storage-Server/wiki/Home-Index)
+# [Home](https://github.com/ellman12/Photos-Storage-Server/wiki/Home)
 
 # [Getting Started](https://github.com/ellman12/Photos-Storage-Server/wiki/Getting-Started)
 
@@ -12,7 +12,7 @@
 
 # [Pages](https://github.com/ellman12/Photos-Storage-Server/wiki/Pages)
 
-## [Home](https://github.com/ellman12/Photos-Storage-Server/wiki/Home)
+## [Home/Index](https://github.com/ellman12/Photos-Storage-Server/wiki/Home-Index)
 
 ## [Collections](https://github.com/ellman12/Photos-Storage-Server/wiki/Collections)
 
