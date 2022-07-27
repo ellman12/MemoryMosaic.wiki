@@ -1,0 +1,1 @@
+This page is like Home/Index except it only shows items you have marked as Starred and that have a Date Taken.
