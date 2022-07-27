@@ -1,1 +1,0 @@
-This is the Home page of PSS. This is where all your items that have a Date Taken and that are not in a folder appear. By default the items with the newest Date Taken are loaded first, but this can be changed with the Ctrl G hotkey. It allows you to pick a new starting date and PSS loads items before/after that date.
