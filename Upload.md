@@ -1,0 +1,3 @@
+The Upload page is where you view items in `pss_upload` that are waiting to be added to your library. Unfortunately, there is no way to drag and drop items into a PSS server. So, to get items in `pss_upload`, you have to do it manually outside the app.
+
+There are two methods of adding items to your library. The first is by going to UploadApply (the first option on the Upload page). The second option is to give Upload the full path to a folder sorted with [GPO](https://github.com/ellman12/Graphical-Photo-Organizer/) and it will import it for you.
