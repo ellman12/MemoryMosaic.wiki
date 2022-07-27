@@ -12,21 +12,20 @@
 
 # [Pages](https://github.com/ellman12/Photos-Storage-Server/wiki/Pages)
 
-## [Home]https://github.com/ellman12/Photos-Storage-Server/wiki/Home)
+## [Home](https://github.com/ellman12/Photos-Storage-Server/wiki/Home)
 
-## [Collections]https://github.com/ellman12/Photos-Storage-Server/wiki/Collections)
+## [Collections](https://github.com/ellman12/Photos-Storage-Server/wiki/Collections)
 
-## [Upload]https://github.com/ellman12/Photos-Storage-Server/wiki/Upload)
+## [Upload](https://github.com/ellman12/Photos-Storage-Server/wiki/Upload)
 
-## [Starred]https://github.com/ellman12/Photos-Storage-Server/wiki/Starred)
+## [Starred](https://github.com/ellman12/Photos-Storage-Server/wiki/Starred)
 
-## [No DT]https://github.com/ellman12/Photos-Storage-Server/wiki/No-DT)
+## [No DT](https://github.com/ellman12/Photos-Storage-Server/wiki/No-DT)
 
-## [Memories]https://github.com/ellman12/Photos-Storage-Server/wiki/Memories)
+## [Memories](https://github.com/ellman12/Photos-Storage-Server/wiki/Memories)
 
-## [Search]https://github.com/ellman12/Photos-Storage-Server/wiki/Search)
+## [Search](https://github.com/ellman12/Photos-Storage-Server/wiki/Search)
 
-## [Trash]https://github.com/ellman12/Photos-Storage-Server/wiki/Trash)
-
+## [Trash](https://github.com/ellman12/Photos-Storage-Server/wiki/Trash)
 
 ## [Settings](https://github.com/ellman12/Photos-Storage-Server/wiki/Settings)
