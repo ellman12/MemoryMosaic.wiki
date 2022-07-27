@@ -1,0 +1,1 @@
+This page is like Index except the total opposite. The only items shown here are those without a Date Taken.
