@@ -10,4 +10,23 @@
 
 ## [What Is a Short Path?](https://github.com/ellman12/Photos-Storage-Server/wiki/Concepts-and-Conventions#what-is-a-short-path)
 
+# [Pages](https://github.com/ellman12/Photos-Storage-Server/wiki/Pages)
+
+## [Home]https://github.com/ellman12/Photos-Storage-Server/wiki/Home)
+
+## [Collections]https://github.com/ellman12/Photos-Storage-Server/wiki/Collections)
+
+## [Upload]https://github.com/ellman12/Photos-Storage-Server/wiki/Upload)
+
+## [Starred]https://github.com/ellman12/Photos-Storage-Server/wiki/Starred)
+
+## [No DT]https://github.com/ellman12/Photos-Storage-Server/wiki/No-DT)
+
+## [Memories]https://github.com/ellman12/Photos-Storage-Server/wiki/Memories)
+
+## [Search]https://github.com/ellman12/Photos-Storage-Server/wiki/Search)
+
+## [Trash]https://github.com/ellman12/Photos-Storage-Server/wiki/Trash)
+
+
 ## [Settings](https://github.com/ellman12/Photos-Storage-Server/wiki/Settings)
