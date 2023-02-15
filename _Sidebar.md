@@ -16,7 +16,7 @@
 
 ## [Collections](https://github.com/ellman12/Photos-Storage-Server/wiki/Collections)
 
-## [Upload](https://github.com/ellman12/Photos-Storage-Server/wiki/Upload)
+## [Import](https://github.com/ellman12/Photos-Storage-Server/wiki/Import)
 
 ## [Starred](https://github.com/ellman12/Photos-Storage-Server/wiki/Starred)
 
