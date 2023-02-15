@@ -8,6 +8,6 @@ Internal Date Taken metadata for files is updated when they are added to your li
 
 # What Is a Short Path?
 A **short path**, also known as **shortPath**, **DB short path**, or **database short path** is the path to a photo or video in your library, relative to `pss_library` (your library folder). The PSS database stores these and uses them to locate and display the items in your library.<br>
-E.g., imagine an item in your library with the Date Taken of 5/12/2021 10:44:33 and the filename of `20210512_104433.jpg`. PSS would give it a short path of `2021/4/20210512_104433.jpg`. In V2.0, `null` Date Taken is now supported, and items without a DT get short paths that look like `Unknown/filename.jpg`.
+E.g., imagine an item in your library with the Date Taken of 5/12/2021 10:44:33 and the filename of `20210512_104433.jpg`. PSS would give it a short path of `2021/4/20210512_104433.jpg`. In V2.0 and beyond, `null` Date Taken is now supported, and items without a DT get short paths that look like `Unknown/filename.jpg`.
 
 What's nice about this is it makes it super easy to move your library. Since all the short paths are relative to the library folder, you can move your library folder and nothing will need to change in the database.
