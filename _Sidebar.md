@@ -1,31 +1,29 @@
-# [Home](https://github.com/ellman12/Photos-Storage-Server/wiki/Home)
+# [Home](https://github.com/ellman12/MemoryMosaic/wiki/Home)
 
-# [Getting Started](https://github.com/ellman12/Photos-Storage-Server/wiki/Getting-Started)
+# [Getting Started](https://github.com/ellman12/MemoryMosaic/wiki/Getting-Started)
 
-# [Concepts and Conventions](https://github.com/ellman12/Photos-Storage-Server/wiki/Concepts-and-Conventions)
+# [Concepts and Conventions](https://github.com/ellman12/MemoryMosaic/wiki/Concepts-and-Conventions)
+## [What is Date Taken?](https://github.com/ellman12/MemoryMosaic/wiki/Concepts-and-Conventions#what-is-date-taken)
 
-## [What is Date Taken?](https://github.com/ellman12/Photos-Storage-Server/wiki/Concepts-and-Conventions#what-is-date-taken)
+## [How Date Taken Is Read and Updated](https://github.com/ellman12/MemoryMosaic/wiki/How-Date-Taken-Is-Read-and-Updated)
 
-## [How Date Taken Is Read and Updated](https://github.com/ellman12/Photos-Storage-Server/wiki/How-Date-Taken-Is-Read-and-Updated)
+## [What Is a Relative/Short Path?](https://github.com/ellman12/MemoryMosaic/wiki/Concepts-and-Conventions#what-is-a-relative-path)
 
-## [What Is a Short Path?](https://github.com/ellman12/Photos-Storage-Server/wiki/Concepts-and-Conventions#what-is-a-short-path)
+# [Pages](https://github.com/ellman12/MemoryMosaic/wiki/Pages)
+## [Home](https://github.com/ellman12/MemoryMosaic/wiki/Home-Index)
 
-# [Pages](https://github.com/ellman12/Photos-Storage-Server/wiki/Pages)
+## [Collections](https://github.com/ellman12/MemoryMosaic/wiki/Collections)
 
-## [Home/Index](https://github.com/ellman12/Photos-Storage-Server/wiki/Home-Index)
+## [Import](https://github.com/ellman12/MemoryMosaic/wiki/Import)
 
-## [Collections](https://github.com/ellman12/Photos-Storage-Server/wiki/Collections)
+## [Starred](https://github.com/ellman12/MemoryMosaic/wiki/Starred)
 
-## [Import](https://github.com/ellman12/Photos-Storage-Server/wiki/Import)
+## [No DT](https://github.com/ellman12/MemoryMosaic/wiki/No-DT)
 
-## [Starred](https://github.com/ellman12/Photos-Storage-Server/wiki/Starred)
+## [Memories](https://github.com/ellman12/MemoryMosaic/wiki/Memories)
 
-## [No DT](https://github.com/ellman12/Photos-Storage-Server/wiki/No-DT)
+## [Search](https://github.com/ellman12/MemoryMosaic/wiki/Search)
 
-## [Memories](https://github.com/ellman12/Photos-Storage-Server/wiki/Memories)
+## [Trash](https://github.com/ellman12/MemoryMosaic/wiki/Trash)
 
-## [Search](https://github.com/ellman12/Photos-Storage-Server/wiki/Search)
-
-## [Trash](https://github.com/ellman12/Photos-Storage-Server/wiki/Trash)
-
-## [Settings](https://github.com/ellman12/Photos-Storage-Server/wiki/Settings)
+## [Settings](https://github.com/ellman12/MemoryMosaic/wiki/Settings)
