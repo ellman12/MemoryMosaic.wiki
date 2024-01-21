@@ -8,7 +8,7 @@
 ## [What Is a Relative/Short Path?](https://github.com/ellman12/MemoryMosaic/wiki/Concepts-and-Conventions#what-is-a-relativeshort-path)
 
 # Pages
-## [Home](https://github.com/ellman12/MemoryMosaic/wiki/Home-Index)
+## [Home](https://github.com/ellman12/MemoryMosaic/wiki/Home)
 
 ## [Collections](https://github.com/ellman12/MemoryMosaic/wiki/Collections)
 
@@ -18,10 +18,18 @@
 
 ## [No DT](https://github.com/ellman12/MemoryMosaic/wiki/No-DT)
 
+## [Trash](https://github.com/ellman12/MemoryMosaic/wiki/Trash)
+
 ## [Memories](https://github.com/ellman12/MemoryMosaic/wiki/Memories)
 
 ## [Search](https://github.com/ellman12/MemoryMosaic/wiki/Search)
 
-## [Trash](https://github.com/ellman12/MemoryMosaic/wiki/Trash)
-
 ## [Settings](https://github.com/ellman12/MemoryMosaic/wiki/Settings)
+
+### Maintenance
+#### [Backups](https://github.com/ellman12/MemoryMosaic/wiki/Maintenance/Backups)
+
+#### [Missing Files](https://github.com/ellman12/MemoryMosaic/wiki/Maintenance/Missing-Files)
+
+#### [Untracked Files](https://github.com/ellman12/MemoryMosaic/wiki/Maintenance/Untracked-Files)
+
