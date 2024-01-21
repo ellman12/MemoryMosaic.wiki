@@ -8,7 +8,7 @@
 ## [What Is a Relative/Short Path?](https://github.com/ellman12/MemoryMosaic/wiki/Concepts-and-Conventions#what-is-a-relativeshort-path)
 
 # Pages
-## [Home](https://github.com/ellman12/MemoryMosaic/wiki/Home)
+## [Home](https://github.com/ellman12/MemoryMosaic/wiki/Home-Page)
 
 ## [Collections](https://github.com/ellman12/MemoryMosaic/wiki/Collections)
 
