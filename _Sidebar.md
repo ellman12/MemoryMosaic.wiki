@@ -7,7 +7,7 @@
 
 ## [How Date Taken Is Read and Updated](https://github.com/ellman12/MemoryMosaic/wiki/How-Date-Taken-Is-Read-and-Updated)
 
-## [What Is a Relative/Short Path?](https://github.com/ellman12/MemoryMosaic/wiki/Concepts-and-Conventions#what-is-a-relative-path)
+## [What Is a Relative/Short Path?](https://github.com/ellman12/MemoryMosaic/wiki/Concepts-and-Conventions#what-is-a-relativeshort-path)
 
 # [Pages](https://github.com/ellman12/MemoryMosaic/wiki/Pages)
 ## [Home](https://github.com/ellman12/MemoryMosaic/wiki/Home-Index)
