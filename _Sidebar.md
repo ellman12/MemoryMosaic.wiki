@@ -2,12 +2,12 @@
 
 # [Getting Started](https://github.com/ellman12/MemoryMosaic/wiki/Getting-Started)
 
-# [Concepts and Conventions](https://github.com/ellman12/MemoryMosaic/wiki/Concepts-and-Conventions)
+# Concepts and Conventions
 ## [What is Date Taken?](https://github.com/ellman12/MemoryMosaic/wiki/Concepts-and-Conventions#what-is-date-taken)
 
 ## [What Is a Relative/Short Path?](https://github.com/ellman12/MemoryMosaic/wiki/Concepts-and-Conventions#what-is-a-relativeshort-path)
 
-# [Pages](https://github.com/ellman12/MemoryMosaic/wiki/Pages)
+# Pages
 ## [Home](https://github.com/ellman12/MemoryMosaic/wiki/Home-Index)
 
 ## [Collections](https://github.com/ellman12/MemoryMosaic/wiki/Collections)
