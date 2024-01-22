@@ -8,23 +8,25 @@
 ## [What Is a Relative/Short Path?](https://github.com/ellman12/MemoryMosaic/wiki/Concepts-and-Conventions#what-is-a-relativeshort-path)
 
 # Pages
-## [Home](https://github.com/ellman12/MemoryMosaic/wiki/Home-Page)
+## [Main Pages](https://github.com/ellman12/MemoryMosaic/wiki/Main-Pages)
+### [Home](https://github.com/ellman12/MemoryMosaic/wiki/Home-Page)
 
-## [Collections](https://github.com/ellman12/MemoryMosaic/wiki/Collections)
+### [Collections](https://github.com/ellman12/MemoryMosaic/wiki/Collections)
 
-## [Import](https://github.com/ellman12/MemoryMosaic/wiki/Import)
+### [Import](https://github.com/ellman12/MemoryMosaic/wiki/Import)
 
-## [Starred](https://github.com/ellman12/MemoryMosaic/wiki/Starred)
+### [Starred](https://github.com/ellman12/MemoryMosaic/wiki/Starred)
 
-## [No DT](https://github.com/ellman12/MemoryMosaic/wiki/No-DT)
+### [No DT](https://github.com/ellman12/MemoryMosaic/wiki/No-DT)
 
-## [Trash](https://github.com/ellman12/MemoryMosaic/wiki/Trash)
+### [Trash](https://github.com/ellman12/MemoryMosaic/wiki/Trash)
 
-## [Memories](https://github.com/ellman12/MemoryMosaic/wiki/Memories)
+### [Memories](https://github.com/ellman12/MemoryMosaic/wiki/Memories)
 
-## [Search](https://github.com/ellman12/MemoryMosaic/wiki/Search)
+### [Search](https://github.com/ellman12/MemoryMosaic/wiki/Search)
 
-## [Settings](https://github.com/ellman12/MemoryMosaic/wiki/Settings)
+## Other Pages
+### [Settings](https://github.com/ellman12/MemoryMosaic/wiki/Settings)
 
 ### Maintenance
 #### [Backups](https://github.com/ellman12/MemoryMosaic/wiki/Maintenance/Backups)
