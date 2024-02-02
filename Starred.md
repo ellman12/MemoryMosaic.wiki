@@ -1,1 +1,1 @@
-This page is like Home/Index except it only shows items you have marked as Starred and that have a Date Taken.
+This page only shows items you have marked as Starred, regardless if they're in a folder or lack Date Taken.
