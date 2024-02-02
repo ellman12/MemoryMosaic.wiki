@@ -27,13 +27,4 @@
 
 ### [Search](https://github.com/ellman12/MemoryMosaic/wiki/Search)
 
-## Other Pages
 ### [Settings](https://github.com/ellman12/MemoryMosaic/wiki/Settings)
-
-### Maintenance
-#### [Backups](https://github.com/ellman12/MemoryMosaic/wiki/Maintenance/Backups)
-
-#### [Missing Files](https://github.com/ellman12/MemoryMosaic/wiki/Maintenance/Missing-Files)
-
-#### [Untracked Files](https://github.com/ellman12/MemoryMosaic/wiki/Maintenance/Untracked-Files)
-
