@@ -5,4 +5,4 @@ This page allows you to pick a day and month, and MemoryMosaic will show you eve
 5/1/2019<br>
 5/1/2018<br>
 
-The Memories page would load and display all three of these if you picked May 1st, hence why it's called `Memories`.
+The Memories page would load and display all three of these if you picked May 1st.
