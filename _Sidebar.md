@@ -13,6 +13,8 @@
 
 ### [Collections](https://github.com/ellman12/MemoryMosaic/wiki/Collections)
 
+### [CollectionView](https://github.com/ellman12/MemoryMosaic/wiki/CollectionView)
+
 ### [Import](https://github.com/ellman12/MemoryMosaic/wiki/Import)
 
 ### [Starred](https://github.com/ellman12/MemoryMosaic/wiki/Starred)
