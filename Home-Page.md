@@ -1,1 +1,3 @@
+![Home Alt](https://github.com/ellman12/MemoryMosaic/assets/56001219/85ad6223-400a-4238-b6da-b71bcefb25bd)
+
 This is the Home page of MM. This is where all your items that have a Date Taken and that are not in a folder appear. By default the items with the newest Date Taken are loaded first, but this can be changed with the Ctrl G hotkey. It allows you to pick a new starting date and MM loads items before/after that date.
