@@ -1,1 +1,1 @@
-This page is like Index except the total opposite. The only items shown here are those without a Date Taken.
+The only items shown here are those without a Date Taken and that are not in a folder.
