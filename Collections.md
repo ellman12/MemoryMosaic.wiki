@@ -8,6 +8,6 @@ A **Folder** is like an Album, except any items added to it are kept separate fr
 
 Collectively, they are referred to as **Collections**.
 
-Clicking a Collection here will take you to `CollectionView`, which allows you to view its contents and control how it is sorted.
+Clicking a Collection here will take you to [CollectionView](https://github.com/ellman12/MemoryMosaic/wiki/CollectionView), which allows you to view its contents and control how it is sorted.
 
 A folder icon means that Collection is a folder. A lock icon means it is readonly.
