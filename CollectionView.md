@@ -7,3 +7,4 @@ A Collection marked readonly cannot
 * Be renamed
 * Change between album/folder
 * Have its cover changed
+* Be deleted
